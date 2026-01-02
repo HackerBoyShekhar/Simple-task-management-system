@@ -1,0 +1,161 @@
+body {
+  background: #f4f6f8;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.container {
+  width: 420px;
+  margin: 80px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.task-input {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.task-input input,
+.task-input select {
+  flex: 1;
+  padding: 10px;
+}
+
+.task-input button {
+  background: #22c55e;
+  border: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+.title {
+  font-weight: 500;
+}
+
+.badge {
+  margin-left: 8px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+}
+
+.low { background: #22c55e; }
+.medium { background: #f59e0b; }
+.high { background: #ef4444; }
+
+.delete {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.logout {
+  width: 100%;
+  margin-top: 15px;
+  background: black;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.empty {
+  text-align: center;
+  color: #6b7280;
+}
+/* ===== LOGIN PAGE ===== */
+
+.auth-container {
+  width: 360px;
+  margin: 120px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.auth-container h2 {
+  margin-bottom: 5px;
+  font-size: 26px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-container button:hover {
+  background: #1d4ed8;
+}
+
+.error {
+  color: #ef4444;
+  margin-top: 12px;
+  font-size: 14px;
+}
+.switch-auth {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.switch-auth a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.switch-auth a:hover {
+  text-decoration: underline;
+}

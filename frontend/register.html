@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Register | Task Manager</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="auth-container">
+    <h2>Create Account</h2>
+    <p class="subtitle">Sign up to get started</p>
+
+    <input type="text" id="name" placeholder="Full name" />
+    <input type="email" id="email" placeholder="Email address" />
+    <input type="password" id="password" placeholder="Password" />
+
+    <button onclick="register()">Register</button>
+
+    <p id="msg" class="error"></p>
+
+    <!-- BACK TO LOGIN -->
+    <p class="switch-auth">
+      Already have an account?
+      <a href="index.html">Login</a>
+    </p>
+  </div>
+
+  <script src="js/register.js"></script>
+</body>
+</html>
